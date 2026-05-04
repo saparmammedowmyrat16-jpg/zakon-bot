@@ -1,0 +1,14 @@
+{
+  "name": "zakon-bot",
+  "version": "1.0.0",
+  "description": "Zakon Development AI Discord Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "express": "^4.18.2",
+    "openai": "^4.0.0"
+  }
+}
